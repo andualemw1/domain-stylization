@@ -1,7 +1,7 @@
 # WCT-IN: WCT-Enhanced Instance Normalization for Unsupervised Domain Adaptation
 
 <p align="center">
-  <img src="asset/Gaussian-Based_AdaIN (2).png" width="950"/>
+  <img src="asset/GAIN (2).png" width="950"/>
 </p>
 
 <p align="center">
